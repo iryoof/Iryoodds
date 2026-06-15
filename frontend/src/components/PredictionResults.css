@@ -1,0 +1,286 @@
+.prediction-results {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.prediction-results h2 {
+  color: #667eea;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+}
+
+.prediction-results h3 {
+  color: #555;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.match-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.team-info {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.team-info h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.team-info.home {
+  border-right: 2px solid #e0e0e0;
+}
+
+.team-info.away {
+  border-left: 2px solid #e0e0e0;
+}
+
+.expected-goals {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #667eea;
+  margin-bottom: 0.5rem;
+}
+
+.goals-label {
+  font-size: 0.9rem;
+  color: #999;
+  font-weight: 500;
+}
+
+.result-highlight {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.most-likely h4 {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.most-likely .score {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.most-likely .probability {
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+.outcome-probabilities {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.probability-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.prob-item {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  border-left: 4px solid #ddd;
+  transition: all 0.3s ease;
+}
+
+.prob-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.prob-item.home {
+  border-left-color: #667eea;
+}
+
+.prob-item.draw {
+  border-left-color: #764ba2;
+}
+
+.prob-item.away {
+  border-left-color: #f06b6b;
+}
+
+.prob-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.prob-value {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.prob-item.home .prob-value {
+  color: #667eea;
+}
+
+.prob-item.draw .prob-value {
+  color: #764ba2;
+}
+
+.prob-item.away .prob-value {
+  color: #f06b6b;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.chart-container {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.chart-container h3 {
+  margin-bottom: 1rem;
+}
+
+.detailed-scores-table {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.detailed-scores-table h3 {
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table thead {
+  background: #e0e0e0;
+}
+
+table th {
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+}
+
+table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+table tbody tr {
+  transition: all 0.2s ease;
+}
+
+table tbody tr:hover {
+  background: rgba(102, 126, 234, 0.05);
+}
+
+table tbody tr.highlight {
+  background: rgba(102, 126, 234, 0.1);
+  font-weight: 500;
+}
+
+.score-cell {
+  font-weight: bold;
+  color: #667eea;
+  font-size: 1.1rem;
+}
+
+.probability-bar {
+  height: 20px;
+  background: #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+}
+
+.percentage {
+  text-align: right;
+  font-weight: 500;
+  color: #667eea;
+}
+
+@media (max-width: 1200px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .match-summary {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .team-info.home {
+    border-right: none;
+    border-bottom: 2px solid #e0e0e0;
+  }
+
+  .team-info.away {
+    border-left: none;
+    border-top: 2px solid #e0e0e0;
+  }
+
+  .result-highlight {
+    order: -1;
+  }
+
+  .probability-row {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 0.85rem;
+  }
+
+  table th,
+  table td {
+    padding: 0.5rem;
+  }
+}
