@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "iryoodds",
+  "compatibility_date": "2026-06-15",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "cloudflare-single-file"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
